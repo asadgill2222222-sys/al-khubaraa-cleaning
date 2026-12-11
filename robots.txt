@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://al-khubaraa-cleaning.vercel.app/sitemap.xml
